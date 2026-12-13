@@ -44,7 +44,7 @@ The browser runtime is the retained compiled React/Next.js application with the 
 Run the original project's build first. Then export it into this package, check the result, review the changes and push when ready:
 
 ```sh
-python3 tools/export.py /path/to/original/faheem-clone
+python3 tools/export.py /path/to/portfolio-source
 npm run build
 npm test
 ```
