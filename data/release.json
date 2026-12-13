@@ -1,0 +1,407 @@
+{
+  "files": {
+    "data/flight/experience/index.txt": {
+      "bytes": 7518,
+      "sha256": "ee0e202c7b32103880407a5cb22fea6426f88af60e304ab686af8b6469fdf828"
+    },
+    "data/flight/index.txt": {
+      "bytes": 8453,
+      "sha256": "5eb5eacf4dcd096fd829c79e1c501ddad230d0b9f9d55448fbb7e3d4812302ed"
+    },
+    "data/flight/projects/ai-short-video/index.txt": {
+      "bytes": 15466,
+      "sha256": "42ec28d91eea0ff10fb872fe7f4bae2edc4ce689cd07e77b79156b23f8e86fc6"
+    },
+    "data/flight/projects/cosmetic-web-store/index.txt": {
+      "bytes": 15030,
+      "sha256": "6ecb7d43ff2a189af9e975f7a5c2c7c0b3dde8db1d1ce55be38c7e183f95f7e2"
+    },
+    "data/flight/projects/crypto-market/index.txt": {
+      "bytes": 17110,
+      "sha256": "8ff3cf478cdc2d501a86415a8d5cc6bb05ea975266ae6ddd3199b7131f65909b"
+    },
+    "data/flight/projects/gmail-kanban-manager/index.txt": {
+      "bytes": 16640,
+      "sha256": "60027e13989b327f9030083c4bd832e8b79670158c5d9508dcd8d41eccdf9b13"
+    },
+    "data/flight/projects/hotel-booking/index.txt": {
+      "bytes": 14788,
+      "sha256": "8fa93514f72e33120324bd33f07238ea94e1e3ba6e65f8969a43af54fd6afd7a"
+    },
+    "data/flight/projects/index.txt": {
+      "bytes": 7611,
+      "sha256": "649333d4087ec86927fb7167f5c2f910bfcc9d5b2e93cd7370f422af32d13ddd"
+    },
+    "data/flight/projects/operis/index.txt": {
+      "bytes": 15135,
+      "sha256": "730d905bb69f6e659a6505c5e28ebea4d17e0d399bd9bc903c44291dc0ffe7ae"
+    },
+    "data/flight/projects/pca-erp/index.txt": {
+      "bytes": 14812,
+      "sha256": "8ce248ba9d32c7a50e5bdde8ad2020a203d87a13993513ddf8e025aca73a172a"
+    },
+    "data/flight/projects/tps-management-solution/index.txt": {
+      "bytes": 14533,
+      "sha256": "9ca1c7e3d6cd56eb555b11b27e1626b326302b036fe88c9980663b19f0f6ceba"
+    },
+    "data/pages/experience/index.html": {
+      "bytes": 19788,
+      "sha256": "0e920c8e9319fee5b4411818dae7f31b8edaa1959006dc430e8b4d6386e81251"
+    },
+    "data/pages/index.html": {
+      "bytes": 85297,
+      "sha256": "3ea896c5f1e2601c06e0456e87fbc9a07858fb6965b7eeeef35117870403d751"
+    },
+    "data/pages/projects/ai-short-video/index.html": {
+      "bytes": 31270,
+      "sha256": "dbc4f96f618bba174bef460867895456016fc573a751c78489dbb7f6c643ea12"
+    },
+    "data/pages/projects/cosmetic-web-store/index.html": {
+      "bytes": 30411,
+      "sha256": "c4a6e6d20918188b722db35156c6e8e629f7705f5a3ba8160d4fd4fc1a0a6298"
+    },
+    "data/pages/projects/crypto-market/index.html": {
+      "bytes": 34295,
+      "sha256": "ce268919b08d0b17deb6a20178cda19b4561a0338da90c9c9d3af3d333626e38"
+    },
+    "data/pages/projects/gmail-kanban-manager/index.html": {
+      "bytes": 33411,
+      "sha256": "ef2c249fbf0c1f5bd35c4ef790e1a7084f694a236c37172eb5d20c6d7019e2f8"
+    },
+    "data/pages/projects/hotel-booking/index.html": {
+      "bytes": 29946,
+      "sha256": "e1504cd33b83350ea2daefffe6b76edc4829f44c1d92488adbd8ee1eed38b34f"
+    },
+    "data/pages/projects/index.html": {
+      "bytes": 35304,
+      "sha256": "a83cb9a4c36ffcf12626fb4b61c108d5476300a86313af54b990ad8afa2d9e0f"
+    },
+    "data/pages/projects/operis/index.html": {
+      "bytes": 29732,
+      "sha256": "95b023116c860b1e7069fcb910664ad768df0ca8c698f195ff5f1dcf0fddb842"
+    },
+    "data/pages/projects/pca-erp/index.html": {
+      "bytes": 29164,
+      "sha256": "462b3159aa72e0b34a3c288171937eb7e03b9dd452f52c704278b6a3ea3720c6"
+    },
+    "data/pages/projects/tps-management-solution/index.html": {
+      "bytes": 28630,
+      "sha256": "c92f1dd6089ec0b982ad71b2f0efe4bedaa2bcd409a5349c268856d9f54e5299"
+    },
+    "public/_next/static/chunks/107.7d7e27c85ed2eb32.js": {
+      "bytes": 87040,
+      "sha256": "24ece57005f55890dcbe89cd18b7ac8d1d48f51ce1a4c24caa25228bbd30d1df"
+    },
+    "public/_next/static/chunks/175-ceb6ecceb54d4a2f.js": {
+      "bytes": 17909,
+      "sha256": "d95e0ef01055409474c7a06446b19493099004caba2d93681a9c1b07e18037e6"
+    },
+    "public/_next/static/chunks/255-cb395327542b56ef.js": {
+      "bytes": 172308,
+      "sha256": "06f46deca2b73d608beae43057b40b2f25793dd906386b978ea43dc43b09a318"
+    },
+    "public/_next/static/chunks/30a37ab2-d5cc98504e699200.js": {
+      "bytes": 25729,
+      "sha256": "0d85ba6230b3ddc1ca7cde206ac64d1411ffe1df60d79535e57ef20cc0387f78"
+    },
+    "public/_next/static/chunks/480-467ea2986d8063f9.js": {
+      "bytes": 16464,
+      "sha256": "b8ace172e6261bb4760ff389d3becb211fe181b58e529aab5dba4444c6614cc6"
+    },
+    "public/_next/static/chunks/4bd1b696-c023c6e3521b1417.js": {
+      "bytes": 173019,
+      "sha256": "2c752a401191671d5bbbe7514f5828bbb0a7cc50bfbe77ddaf1b1ccba4412ed2"
+    },
+    "public/_next/static/chunks/51749ec1.194fb159eddbb0cb.js": {
+      "bytes": 146593,
+      "sha256": "dad9736ef625f8769f98176d9f4ec740b3e3c53cc1aa64441856283cf2269874"
+    },
+    "public/_next/static/chunks/571.0ad610bc3aaf489b.js": {
+      "bytes": 2436,
+      "sha256": "3105d40ae318d57cd5d8ed7afd1d82e274851644f33e177b4e90cc41c11a3137"
+    },
+    "public/_next/static/chunks/619-ba102abea3e3d0e4.js": {
+      "bytes": 8537,
+      "sha256": "9541ff3dd96091ca8bebc305fb72eca68e6015a177e1d3b4aa72859dc52fbdd7"
+    },
+    "public/_next/static/chunks/795d4814-3d6d7d967c9ca3fd.js": {
+      "bytes": 1427,
+      "sha256": "51ba989cf47690407950a949ebbb7fcf0d8aba51819778e14f74cfa140f95786"
+    },
+    "public/_next/static/chunks/851.9932653be7dba100.js": {
+      "bytes": 13250,
+      "sha256": "3cee34b690be8ab3f67b9a130abb2cd0b24abc1f7c6407d41740df6cd689e8df"
+    },
+    "public/_next/static/chunks/8e1d74a4-ee1a13029c784985.js": {
+      "bytes": 4225,
+      "sha256": "9532498eb297de50646a10f7a1ad10e480f670d6452660cb2c8ce2d3cbb57060"
+    },
+    "public/_next/static/chunks/947-79af0c80724f7023.js": {
+      "bytes": 124568,
+      "sha256": "476183654170d1e9b94ed36ec60607c2f494734ae8de75eea30712d9bf8df57c"
+    },
+    "public/_next/static/chunks/951.ce58394db5c6aec5.js": {
+      "bytes": 3452,
+      "sha256": "240b0637cc8f1eaeee039f32f284061c9df4c4fb90418a44eb033304ff2c2801"
+    },
+    "public/_next/static/chunks/app/experience/page-8fb37cc88ed416c8.js": {
+      "bytes": 6394,
+      "sha256": "8fb37cc88ed416c8711e4beb19e9b826c69786de3efcfbb8b7e26c897ec9619a"
+    },
+    "public/_next/static/chunks/app/layout-5ed157e8da583e44.js": {
+      "bytes": 19113,
+      "sha256": "5ed157e8da583e449016a597b346f9ef13392bcdf3cfd6e356b9a44804ff1322"
+    },
+    "public/_next/static/chunks/app/not-found-418c7d3b4866ab31.js": {
+      "bytes": 183,
+      "sha256": "c3212733fda4314cfb92562471bc46fcb0daf141fef108959ca0bb93aba31ab4"
+    },
+    "public/_next/static/chunks/app/page-50e5238d81d0ef87.js": {
+      "bytes": 44528,
+      "sha256": "50e5238d81d0ef874bc0b00ba2fd2351b3700245ad0f45a951b887ca45ea89c2"
+    },
+    "public/_next/static/chunks/app/projects/%5Bid%5D/page-7d95dee1e74c82e3.js": {
+      "bytes": 1070,
+      "sha256": "586a1482e08298ec54fea1696f546c11b264db59437c174c4fa2b4e1912eef80"
+    },
+    "public/_next/static/chunks/app/projects/[id]/page-7d95dee1e74c82e3.js": {
+      "bytes": 1070,
+      "sha256": "586a1482e08298ec54fea1696f546c11b264db59437c174c4fa2b4e1912eef80"
+    },
+    "public/_next/static/chunks/app/projects/page-4ca6238e7c970d5e.js": {
+      "bytes": 22277,
+      "sha256": "4ca6238e7c970d5efc472a081e2b03a3c68df176cbb162af469dee039947671a"
+    },
+    "public/_next/static/chunks/b536a0f1.d1b33f1d8aa9bc78.js": {
+      "bytes": 353149,
+      "sha256": "bb6128cba30d5843b941b3e2b99e61cb243eceab59bae919ecac63d17c9c16aa"
+    },
+    "public/_next/static/chunks/bd904a5c.1ef0d6cda87f035e.js": {
+      "bytes": 380530,
+      "sha256": "fdee2c84d3028c0954df14266e69d0355a3194059c360340deadbe06732de705"
+    },
+    "public/_next/static/chunks/f8025e75-11d81f083bbbb5b5.js": {
+      "bytes": 1758,
+      "sha256": "b2e122c44cfb943569085dc1114faf62433dcfe85d0193f7c0d2b74fd9985708"
+    },
+    "public/_next/static/chunks/main-app-f9b5d20365cb8be2.js": {
+      "bytes": 557,
+      "sha256": "2e7f54a461dcd0e6291339c749f9048e5dcf98fbd2658bb4fd437d485f3bb385"
+    },
+    "public/_next/static/chunks/polyfills-42372ed130431b0a.js": {
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    "public/_next/static/chunks/webpack-275c245e96e2f221.js": {
+      "bytes": 4114,
+      "sha256": "dcfd7bd65c8d877e3b9c81a473cae6bd9f23290d442411d78956479fec56c0a8"
+    },
+    "public/_next/static/css/1249392e03de5a61.css": {
+      "bytes": 33779,
+      "sha256": "1470d0415c9aeb179bfeeb7b90bc768997a1a14f633a18395600b5f52d9293fd"
+    },
+    "public/_next/static/media/0484562807a97172-s.p.woff2": {
+      "bytes": 7992,
+      "sha256": "872e862918591a9e824dc03ed92f05729435ffbb8ebbb10eff7eda26592b1798"
+    },
+    "public/_next/static/media/4923ffeb796f6092-s.p.woff2": {
+      "bytes": 63212,
+      "sha256": "da0cab8226182bb2c20d723b9b1c9d0bfeecbbb77f983336a46ede9296c44366"
+    },
+    "public/_next/static/media/8888a3826f4a3af4-s.p.woff2": {
+      "bytes": 7740,
+      "sha256": "289e0afc8be731a86822349e54557296f145926496bd2138db1bac0db77f77a2"
+    },
+    "public/_next/static/media/b957ea75a84b6ea7-s.p.woff2": {
+      "bytes": 7848,
+      "sha256": "197a3cbd7290c242c5c765268cdd69a9a39867fdc80cd13071f243a81c56fb76"
+    },
+    "public/_next/static/media/d2f736b85ce1753d-s.p.woff2": {
+      "bytes": 55484,
+      "sha256": "32184a4696344f2fd36a788c56ac8dc001d81d6a5c5298855d7058ce3994e207"
+    },
+    "public/_next/static/media/e4af272ccee01ff0-s.p.woff2": {
+      "bytes": 48432,
+      "sha256": "c940764593d0fe5d596be327ca7558855e018039fb78509aa21921fd3644c3e4"
+    },
+    "public/_next/static/media/eafabf029ad39a43-s.p.woff2": {
+      "bytes": 7900,
+      "sha256": "3dc5d0c52428fe1696264907a1054ebbaac07f8cbe45832c105f819c2ae397c0"
+    },
+    "public/assets/cloud.frag": {
+      "bytes": 2081,
+      "sha256": "d4bd2ceb755cad62271c242ea3d929162b4b99ee7d0e7086f253286836c28df4"
+    },
+    "public/assets/cloud.vert": {
+      "bytes": 92,
+      "sha256": "62db5c7b71e793242a69f80f75d4dcd5cccc3c5d56ac0817d23dcbd56378b642"
+    },
+    "public/documents/Hoang-Le-Nam-CV.pdf": {
+      "bytes": 23716,
+      "sha256": "71b290e21b0d0c97afd32dd99c7fc183fff7ac30188c1eaa4f89a7a2ff3c403d"
+    },
+    "public/images/grain.gif": {
+      "bytes": 76046,
+      "sha256": "b36d10b59a0489d6e8ee673f3357d7f89683920a8ab8c0da9dbf2ec4c1061887"
+    },
+    "public/images/organizations/hcmus-campus.jpg": {
+      "bytes": 247718,
+      "sha256": "8c44efab9ae16c1119c94b291399f8e927121d03be58af56f35fcc21fc80e8a8"
+    },
+    "public/images/organizations/hcmus-logo.png": {
+      "bytes": 75132,
+      "sha256": "90f1c2eaf5e8734b74a9e798ebb484bf2a157f83440e4eef8acb1abe0d8dbc8d"
+    },
+    "public/images/organizations/pca-logo.png": {
+      "bytes": 44915,
+      "sha256": "4d4fada94e7394ede961972c2177cd7377fccea3beaf7be43354cd940223db00"
+    },
+    "public/images/organizations/pca-workplace.webp": {
+      "bytes": 69936,
+      "sha256": "7959b06be6b47cdd8246a0c3e5fad02da83793cfdb22aa5744f82e9ad2344659"
+    },
+    "public/images/projects/ai-short-video.jpg": {
+      "bytes": 155051,
+      "sha256": "ce6da7549d9535071e388e19f868500edf3f28be0773c8d58777ab8c2e8bccc2"
+    },
+    "public/images/projects/cosmetic-web-store.jpg": {
+      "bytes": 236529,
+      "sha256": "b069e54ed752d0ad1906dac8c4655125fcc3f3126cb2cb285040b1be3626693b"
+    },
+    "public/images/projects/crypto-market.jpg": {
+      "bytes": 192318,
+      "sha256": "1497d4e799f829e9c83a155d8849c73c233c681f0a49b663a0cbf1d37758fed3"
+    },
+    "public/images/projects/gmail-kanban-manager.jpg": {
+      "bytes": 224158,
+      "sha256": "074a2a80a7040501b2d25564ec251cf64e9b0174d04e9349173198d6851d8e6c"
+    },
+    "public/images/projects/hotel-booking.png": {
+      "bytes": 1511634,
+      "sha256": "2642877fb26548b384863e2e6376a2350efb152b975cc8fe32be579ab520af46"
+    },
+    "public/images/projects/operis.svg": {
+      "bytes": 2710,
+      "sha256": "9707871455adbd0aab1b4c1ce3593a77f74807f391cd9ddd9d18b507b92babf3"
+    },
+    "public/images/projects/pca-erp.svg": {
+      "bytes": 2714,
+      "sha256": "dc47c351ad81aa63ae297c6a00a3a7fb2b4a2143099aa4c3f0bd3b7d7ad466ae"
+    },
+    "public/images/projects/tps-management-solution.svg": {
+      "bytes": 2842,
+      "sha256": "ba8af267401208a1d749bf98152dd3dd66791c0ae5e33d15fd3c2f0a43c5f44e"
+    },
+    "public/images/skills/LICENSES.txt": {
+      "bytes": 16506,
+      "sha256": "9deb7291037a2b9d8a4d514228a6f46230f4261710ca13135cb8558524190545"
+    },
+    "public/images/skills/bull.svg": {
+      "bytes": 5064,
+      "sha256": "3ba8873cd65e5223ad39e0f130b4624f2c96496cbc98e690967c21c03c2f4e38"
+    },
+    "public/images/skills/jest.svg": {
+      "bytes": 6936,
+      "sha256": "0fcf3b57d7c21528b52f77417fcc2681618c991e0d660a463de1fd3b839cf88f"
+    },
+    "public/images/skills/mikro-orm.svg": {
+      "bytes": 1780,
+      "sha256": "d1fc40ea6866c03e9fa2b6efd56989601f01291dc365aca70fffae0dce714c1e"
+    },
+    "public/images/skills/nestjs.svg": {
+      "bytes": 18366,
+      "sha256": "b6cb66a7befe5357ad65a3e40643ed68d69ae2e2334ed1cd1f72a380e2f3630f"
+    },
+    "public/images/skills/prisma.svg": {
+      "bytes": 1111,
+      "sha256": "6ae42173689167de46b6365880b1f268e8cb3727eb182b4e4b301354f988cb59"
+    },
+    "public/images/skills/react-hook-form.svg": {
+      "bytes": 1128,
+      "sha256": "6ed5238f258b611b7de6e699c2f0db24065909fd877a33068267c3a5504f1c09"
+    },
+    "public/images/skills/redis.svg": {
+      "bytes": 4863,
+      "sha256": "ca0c6c2fb2c2ca73e035ad7c84a038a144efe0bfe9a721a615dd3ffcb3cda9ed"
+    },
+    "public/images/skills/socket-io.svg": {
+      "bytes": 1764,
+      "sha256": "9d1fddfad9e9d7b7230a62548a58152154c1d236298894398eede6a9ff138878"
+    },
+    "public/images/skills/tailwindcss.svg": {
+      "bytes": 1330,
+      "sha256": "f026cacf5f37a9aacd0f83ba24d76deee3fd7a9c4e67b86a1ef68a017ad6522e"
+    },
+    "public/images/skills/tanstack-query.svg": {
+      "bytes": 10018,
+      "sha256": "61280ba911c274f0fb8d62943e3ab5913b690652f1dfb171e92a05a3b49e7e16"
+    },
+    "public/images/skills/typeorm.svg": {
+      "bytes": 31224,
+      "sha256": "2634121aff76ec4b6db96045fc66f2be48ba1b323421280366dafed34e39361c"
+    },
+    "public/images/skills/websocket.svg": {
+      "bytes": 1087,
+      "sha256": "e905b383e1b39dfa2fd737a939683ab7aa35417d347f47fc66e0129b061e1cc0"
+    },
+    "public/images/skills/zod.svg": {
+      "bytes": 2691,
+      "sha256": "15f30a7a20de536514b677520c8d1289ce3600fe04a6fc71489f7e176dfc615c"
+    },
+    "public/images/skills/zustand.svg": {
+      "bytes": 123894,
+      "sha256": "1e0d385d0459cf0be81c9406112b927b57a1709cb2b53b1b342f3ab35c6df929"
+    },
+    "public/styles/journey-99ca85698111e711.css": {
+      "bytes": 27166,
+      "sha256": "99ca85698111e7113de6dd9312d1ac197451c14fcdb34ac8365323a4de2ba79f"
+    }
+  },
+  "routes": {
+    "/": {
+      "flight": "data/flight/index.txt",
+      "html": "data/pages/index.html"
+    },
+    "/experience": {
+      "flight": "data/flight/experience/index.txt",
+      "html": "data/pages/experience/index.html"
+    },
+    "/projects": {
+      "flight": "data/flight/projects/index.txt",
+      "html": "data/pages/projects/index.html"
+    },
+    "/projects/ai-short-video": {
+      "flight": "data/flight/projects/ai-short-video/index.txt",
+      "html": "data/pages/projects/ai-short-video/index.html"
+    },
+    "/projects/cosmetic-web-store": {
+      "flight": "data/flight/projects/cosmetic-web-store/index.txt",
+      "html": "data/pages/projects/cosmetic-web-store/index.html"
+    },
+    "/projects/crypto-market": {
+      "flight": "data/flight/projects/crypto-market/index.txt",
+      "html": "data/pages/projects/crypto-market/index.html"
+    },
+    "/projects/gmail-kanban-manager": {
+      "flight": "data/flight/projects/gmail-kanban-manager/index.txt",
+      "html": "data/pages/projects/gmail-kanban-manager/index.html"
+    },
+    "/projects/hotel-booking": {
+      "flight": "data/flight/projects/hotel-booking/index.txt",
+      "html": "data/pages/projects/hotel-booking/index.html"
+    },
+    "/projects/operis": {
+      "flight": "data/flight/projects/operis/index.txt",
+      "html": "data/pages/projects/operis/index.html"
+    },
+    "/projects/pca-erp": {
+      "flight": "data/flight/projects/pca-erp/index.txt",
+      "html": "data/pages/projects/pca-erp/index.html"
+    },
+    "/projects/tps-management-solution": {
+      "flight": "data/flight/projects/tps-management-solution/index.txt",
+      "html": "data/pages/projects/tps-management-solution/index.html"
+    }
+  },
+  "version": 1
+}

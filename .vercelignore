@@ -1,0 +1,11 @@
+.git/
+.vercel/
+.env*
+tests/
+tools/
+docs/
+server.cjs
+README.md
+*.log
+*.tar.gz
+__pycache__/

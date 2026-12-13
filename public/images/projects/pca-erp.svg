@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">PCA ERP — company project</title>
+  <desc id="desc">Editorial project cover illustrating catalog, appointment scheduling, and resource planning contributions.</desc>
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#d7dfec" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#eff3fa"/>
+  <rect width="1600" height="1000" fill="url(#grid)" opacity=".5"/>
+  <circle cx="1472" cy="164" r="300" fill="#3d6df2" opacity=".055"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="128" y="100" fill="#5c687e" font-size="21" letter-spacing="4">PCA COMPANY SERVICES</text>
+    <text x="1472" y="100" text-anchor="end" fill="#5c687e" font-size="20" letter-spacing="2">COMPANY PROJECT / 02</text>
+    <path d="M128 132H1472" stroke="#d4dce9"/>
+    <text x="120" y="298" fill="#16243e" font-size="174" font-weight="700" letter-spacing="-9">PCA ERP</text>
+    <text x="128" y="365" fill="#5c687e" font-size="38">Catalog configuration meets appointment scheduling.</text>
+    <g fill="none" stroke="#3d6df2" stroke-width="3">
+      <path d="M512 556H576M1024 556H1088"/>
+      <path d="M560 548L576 556L560 564M1072 548L1088 556L1072 564"/>
+    </g>
+    <g fill="#ffffff" stroke="#dce3ef">
+      <rect x="128" y="464" width="384" height="184" rx="24"/>
+      <rect x="576" y="464" width="448" height="184" rx="24"/>
+      <rect x="1088" y="464" width="384" height="184" rx="24"/>
+    </g>
+    <g fill="#3d6df2" font-size="17" font-weight="700" letter-spacing="2">
+      <text x="160" y="510">01 / CONFIGURATION</text>
+      <text x="608" y="510">02 / SCHEDULING</text>
+      <text x="1120" y="510">03 / RESOURCES</text>
+    </g>
+    <g fill="#16243e" font-size="33" font-weight="700">
+      <text x="160" y="562">Catalog</text>
+      <text x="608" y="562">Appointments</text>
+      <text x="1120" y="562">Planning</text>
+    </g>
+    <g fill="#6d7a91" font-size="22">
+      <text x="160" y="605">Options and branch overrides</text>
+      <text x="608" y="605">Booking edits and calendars</text>
+      <text x="1120" y="605">Seats and staff assignment</text>
+    </g>
+    <path d="M128 782H1472" stroke="#d4dce9"/>
+    <text x="128" y="834" fill="#16243e" font-size="24" font-weight="700">Selected full stack contributions</text>
+    <text x="128" y="881" fill="#6d7a91" font-size="23">React / NestJS / Prisma / PostgreSQL</text>
+    <text x="1472" y="881" text-anchor="end" fill="#6d7a91" font-size="20" letter-spacing="2">HOANG LE NAM</text>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "hoang-le-nam-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deployment snapshot of Hoang Le Nam's personalized portfolio",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "build": "node scripts/check.cjs",
+    "test": "node --test --test-isolation=none tests/*.test.cjs && python3 -m unittest discover -s tests -p 'test_*.py'",
+    "start": "node server.cjs"
+  }
+}
